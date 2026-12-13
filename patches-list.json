@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "v1.0.0",
   "appNames": {
     "com.facebook.katana": "Facebook"
   },
@@ -11,7 +11,7 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.facebook.katana": [
-          "490.0.0.63.82"
+          "589.0.0.103.55"
         ]
       },
       "compatibility": [
@@ -22,7 +22,59 @@
           "appIconColor": 550655,
           "targets": [
             {
-              "version": "490.0.0.63.82",
+              "version": "589.0.0.103.55",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Reels banner ads",
+      "description": "Blocks the in-player \"Brand • Ad\" banner-ad overlay fetch shown on top of organic reels in the Reels player.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.facebook.katana": [
+          "589.0.0.103.55"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "Facebook",
+          "packageName": "com.facebook.katana",
+          "description": null,
+          "appIconColor": 550655,
+          "targets": [
+            {
+              "version": "589.0.0.103.55",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide in-feed Reels ads",
+      "description": "Removes sponsored cards from the in-feed horizontal Reels tray in the news feed, while keeping the organic reels in the tray.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.facebook.katana": [
+          "589.0.0.103.55"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "Facebook",
+          "packageName": "com.facebook.katana",
+          "description": null,
+          "appIconColor": 550655,
+          "targets": [
+            {
+              "version": "589.0.0.103.55",
               "experimental": false
             }
           ]
@@ -37,7 +89,7 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.facebook.katana": [
-          "490.0.0.63.82"
+          "589.0.0.103.55"
         ]
       },
       "compatibility": [
@@ -48,7 +100,7 @@
           "appIconColor": 550655,
           "targets": [
             {
-              "version": "490.0.0.63.82",
+              "version": "589.0.0.103.55",
               "experimental": false
             }
           ]

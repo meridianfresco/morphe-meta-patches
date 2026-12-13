@@ -6,48 +6,14 @@ package app.morphe.patches.facebook.ads.mainfeed
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.OpcodesFilter
-import app.morphe.patcher.patch.BytecodePatchContext
 import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.Opcode
-import com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction31i
 
-internal object BaseModelMapperMethodFingerprint : Fingerprint(
-    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
-    returnType = "Lcom/facebook/graphql/modelutil/BaseModelWithTree;",
-    parameters = listOf("L", "I", "I"),
-    filters = OpcodesFilter.opcodesToFilters(
-        Opcode.SGET_OBJECT,
-        Opcode.INVOKE_STATIC,
-        Opcode.MOVE_RESULT_OBJECT,
-        Opcode.CONST_4,
-        Opcode.IF_EQ,
-    ),
-)
-
-internal object GetSponsoredDataModelTemplateMethodFingerprint : Fingerprint(
-    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
-    returnType = "L",
-    parameters = emptyList(),
-    filters = OpcodesFilter.opcodesToFilters(
-        Opcode.CONST,
-        Opcode.INVOKE_STATIC,
-        Opcode.MOVE_RESULT_OBJECT,
-        Opcode.RETURN_OBJECT,
-    ),
-    custom = { method, classDef ->
-        // The sponsored data template method is very short (5-7 instructions)
-        // and contains exactly 2 large CONST (Instruction31i) values used as GraphQL type IDs.
-        val impl = method.implementation
-        if (impl == null) {
-            false
-        } else {
-            val instructions = impl.instructions.toList()
-            val constInstructions = instructions.filterIsInstance<Instruction31i>()
-            instructions.size in 4..10 && constInstructions.size == 2
-        }
-    },
-)
-
+/**
+ * Locates the StoryVisibility getter (a static `(model) -> String` that routes on the unit
+ * type via a run of `instance-of` / `if-nez` checks). HideSponsoredStoriesPatch injects the
+ * v589 ad-data probe at the head of this method.
+ */
 internal object GetStoryVisibilityMethodMatchFingerprint : Fingerprint(
     accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.STATIC),
     returnType = "Ljava/lang/String;",
@@ -70,4 +36,3 @@ internal object GetStoryVisibilityMethodMatchFingerprint : Fingerprint(
         }
     },
 )
-
