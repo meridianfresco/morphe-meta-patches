@@ -1,8 +1,7 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "appNames": {
-    "com.facebook.katana": "Facebook",
-    "com.google.android.apps.maps": "Google Maps"
+    "com.facebook.katana": "Facebook"
   },
   "patches": [
     {
@@ -102,32 +101,6 @@
           "targets": [
             {
               "version": "589.0.0.103.55",
-              "experimental": false
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Open Maps share links in-app",
-      "description": "Routes Google Maps \"Share\" links (maps.app.goo.gl / app.goo.gl) to this patched Maps app instead of the browser, by adding them to its web-link intent-filter.",
-      "use": true,
-      "dependencies": [],
-      "compatiblePackages": {
-        "com.google.android.apps.maps": [
-          "26.49.00.1032234246"
-        ]
-      },
-      "compatibility": [
-        {
-          "name": "Google Maps",
-          "packageName": "com.google.android.apps.maps",
-          "description": null,
-          "appIconColor": 4359668,
-          "targets": [
-            {
-              "version": "26.49.00.1032234246",
               "experimental": false
             }
           ]

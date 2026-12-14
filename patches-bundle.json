@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T03:57:37",
-  "description": "# [1.2.0](https://github.com/meridianfresco/morphe-meta-patches/compare/v1.1.0...v1.2.0) (2026-12-14)\n\n\n### Features\n\n* **maps:** route Google Maps share links (maps.app.goo.gl) in-app ([#26](https://github.com/meridianfresco/morphe-meta-patches/issues/26)) ([f2a6916](https://github.com/meridianfresco/morphe-meta-patches/commit/f2a691697d35acc814999ac76a15ee88f1c77a75))",
-  "download_url": "https://github.com/meridianfresco/morphe-meta-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "created_at": "2026-12-14T04:03:05",
+  "description": "## [1.2.1](https://github.com/meridianfresco/morphe-meta-patches/compare/v1.2.0...v1.2.1) (2026-12-14)\n\n\n### Bug Fixes\n\n* **maps:** remove redundant in-app share-link patch ([#27](https://github.com/meridianfresco/morphe-meta-patches/issues/27)) ([0ce1a36](https://github.com/meridianfresco/morphe-meta-patches/commit/0ce1a3648023b50adc93c1855c65650f4ede1bc1)), closes [#182](https://github.com/meridianfresco/morphe-meta-patches/issues/182)",
+  "download_url": "https://github.com/meridianfresco/morphe-meta-patches/releases/download/v1.2.1/patches-1.2.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.0"
+  "version": "1.2.1"
 }
