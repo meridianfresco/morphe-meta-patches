@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-13T14:43:17",
-  "description": "# 1.1.0 (2026-12-13)\n\n\n### Features\n\n* **facebook:** hide ads on katana v589.0.0.103.55 \u2014 in-feed Reels tray ads, Reels banner ads, feed sponsored stories, and story ads (all default-on, validated on-device)",
-  "download_url": "https://github.com/meridianfresco/morphe-meta-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-14T03:57:37",
+  "description": "# [1.2.0](https://github.com/meridianfresco/morphe-meta-patches/compare/v1.1.0...v1.2.0) (2026-12-14)\n\n\n### Features\n\n* **maps:** route Google Maps share links (maps.app.goo.gl) in-app ([#26](https://github.com/meridianfresco/morphe-meta-patches/issues/26)) ([f2a6916](https://github.com/meridianfresco/morphe-meta-patches/commit/f2a691697d35acc814999ac76a15ee88f1c77a75))",
+  "download_url": "https://github.com/meridianfresco/morphe-meta-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
