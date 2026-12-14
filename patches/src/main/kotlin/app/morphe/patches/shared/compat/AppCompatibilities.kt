@@ -18,4 +18,11 @@ internal object AppCompatibilities {
         appIconColor = 0x0866FF,
         targets = listOf(AppTarget("589.0.0.103.55")),
     )
+
+    val GOOGLE_MAPS = Compatibility(
+        name = "Google Maps",
+        packageName = "com.google.android.apps.maps",
+        appIconColor = 0x4285F4,
+        targets = listOf(AppTarget("26.49.00.1032234246")),
+    )
 }
