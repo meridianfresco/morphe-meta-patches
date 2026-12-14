@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
+  "version": "v1.1.0",
   "appNames": {
     "com.facebook.katana": "Facebook"
   },
@@ -32,7 +32,7 @@
     },
     {
       "name": "Hide Reels banner ads",
-      "description": "Blocks the in-player \"Brand • Ad\" banner-ad overlay fetch shown on top of organic reels in the Reels player.",
+      "description": "Blocks the in-player \"Brand \u00e2\u20ac\u00a2 Ad\" banner-ad overlay fetch shown on top of organic reels in the Reels player.",
       "use": true,
       "dependencies": [],
       "compatiblePackages": {
